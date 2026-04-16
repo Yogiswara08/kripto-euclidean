@@ -1,6 +1,8 @@
 # Tugas Kriptografi
 
-Nama: Yogiswara  
+Nama: Yogiswara Putra Rainanda
+NIM: 231220058
+Kelas: 31
 Mata Kuliah: Kriptografi  
 
 ## Deskripsi
